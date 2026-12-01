@@ -1,0 +1,10 @@
+Scenario,CapacityReductionPercent,Vertices,Edges,Algorithm,MaximumFlowMbps,ExecutionTimeMs,Iterations,BFSEdgeScans,DFSEdgeScans
+Normal,0,1000,2500,Edmonds-Karp,72,0.703,6,16153,0
+Normal,0,1000,2500,Ford-Fulkerson,72,6.031,72,0,195222
+Normal,0,1000,2500,Dinic,72,1.0222,4,20002,4172
+Moderate congestion,67,1000,2500,Edmonds-Karp,23,0.4776,5,11442,0
+Moderate congestion,67,1000,2500,Ford-Fulkerson,23,3.6374,23,0,63866
+Moderate congestion,67,1000,2500,Dinic,23,1.0658,4,19294,4030
+Heavy congestion,89,1000,2500,Edmonds-Karp,7,0.7905,6,12318,0
+Heavy congestion,89,1000,2500,Ford-Fulkerson,7,0.7366,7,0,17355
+Heavy congestion,89,1000,2500,Dinic,7,1.8051,5,22252,4277

@@ -1,0 +1,10 @@
+ScenarioType,Condition,Stage,Algorithm,MaximumFlowMbps,FlowLostMbps,RetainedPercent,ExecutionTimeMs
+ROUTER_FAILURE,"Failed router: 67",Baseline,Edmonds-Karp,72,0,100.0,0.7065
+ROUTER_FAILURE,"Failed router: 67",Baseline,Ford-Fulkerson,72,0,100.0,8.2972
+ROUTER_FAILURE,"Failed router: 67",Baseline,Dinic,72,0,100.0,1.4354
+ROUTER_FAILURE,"Failed router: 67",After failure,Edmonds-Karp,72,0,100.0,0.8334
+ROUTER_FAILURE,"Failed router: 67",After failure,Ford-Fulkerson,72,0,100.0,15.9645
+ROUTER_FAILURE,"Failed router: 67",After failure,Dinic,72,0,100.0,1.4371
+ROUTER_FAILURE,"Failed router: 67",After restoration,Edmonds-Karp,72,0,100.0,0.6805
+ROUTER_FAILURE,"Failed router: 67",After restoration,Ford-Fulkerson,72,0,100.0,6.3353
+ROUTER_FAILURE,"Failed router: 67",After restoration,Dinic,72,0,100.0,0.994
